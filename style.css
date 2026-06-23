@@ -1,0 +1,13 @@
+.quadrado{
+    background-color: darkgray;
+    border-radius:15px;
+    width:450px;
+    text-align:center;
+}
+
+.resultado{
+     background-color: darkgray;
+border-radius:15px;
+width:450px;
+ text-align:center;
+}
